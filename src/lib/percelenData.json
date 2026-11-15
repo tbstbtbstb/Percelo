@@ -285,26 +285,6 @@
     "margeMax": 1353000
   },
   {
-    "id": "17921386194966667",
-    "perceelId": "WOE00-X-8251",
-    "straatAdres": "Agrarisch perceel Woerden",
-    "gemeente": "Woerden",
-    "provincie": "Utrecht",
-    "oppervlakteM2": 2200,
-    "lat": 52.119,
-    "lon": 4.791,
-    "bestemming": "Landelijk gebied Nieuwkoop, 1e herziening",
-    "reedsBouwgrond": false,
-    "slagingskans": 66,
-    "scoreKlasse": "hoog",
-    "geschatteAankoopprijs": 24000,
-    "bouwgrondWaardeMin": 601000,
-    "bouwgrondWaardeMax": 858000,
-    "margeMin": 401000,
-    "margeMax": 658000,
-    "gescoordOp": "2026-10-16T08:16:59.496Z"
-  },
-  {
     "id": "17935272311598241",
     "perceelId": "HET00-X-1668",
     "straatAdres": "Agrarisch perceel Het Hogeland",
