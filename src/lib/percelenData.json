@@ -285,26 +285,6 @@
     "margeMax": 1353000
   },
   {
-    "id": "17939655930449473",
-    "perceelId": "TER00-X-5923",
-    "straatAdres": "Agrarisch perceel Terneuzen",
-    "gemeente": "Terneuzen",
-    "provincie": "Zeeland",
-    "oppervlakteM2": 3500,
-    "lat": 51.327,
-    "lon": 3.963,
-    "bestemming": "Natuur",
-    "reedsBouwgrond": false,
-    "slagingskans": 69,
-    "scoreKlasse": "hoog",
-    "geschatteAankoopprijs": 18000,
-    "bouwgrondWaardeMin": 564000,
-    "bouwgrondWaardeMax": 805000,
-    "margeMin": 266000,
-    "margeMax": 507000,
-    "gescoordOp": "2026-11-06T11:46:33.044Z"
-  },
-  {
     "id": "17942244529329827",
     "perceelId": "TWE00-X-1348",
     "straatAdres": "Agrarisch perceel Twenterand",
