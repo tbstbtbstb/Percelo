@@ -21723,5 +21723,25 @@
     "margeMin": 409000,
     "margeMax": 707000,
     "gescoordOp": "2026-12-06T12:39:17.593Z"
+  },
+  {
+    "id": "17986288415164811",
+    "perceelId": "VIJ00-X-7771",
+    "straatAdres": "Agrarisch perceel Vijfheerenlanden",
+    "gemeente": "Vijfheerenlanden",
+    "provincie": "Zuid-Holland",
+    "oppervlakteM2": 2500,
+    "lat": 51.911,
+    "lon": 5.035,
+    "bestemming": "Agrarisch",
+    "reedsBouwgrond": false,
+    "slagingskans": 68,
+    "scoreKlasse": "hoog",
+    "geschatteAankoopprijs": 30000,
+    "bouwgrondWaardeMin": 735000,
+    "bouwgrondWaardeMax": 1050000,
+    "margeMin": 505000,
+    "margeMax": 820000,
+    "gescoordOp": "2026-12-30T11:07:21.516Z"
   }
 ]
